@@ -22,7 +22,8 @@ def check(case, assertion):
     results.append({'case': case, 'witness_passed': True})
 
 def expect(actual, expected):
-    assert actual == expected, (actual, expected)
+    if actual != expected:
+        raise AssertionError((actual, expected))
 
 def database():
     db = sqlite3.connect(':memory:')
