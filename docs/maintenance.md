@@ -18,3 +18,7 @@ As of 2026-11-03:
 When PyYAML is available in a chosen development environment, run the bundled skill-creator's `scripts/quick_validate.py` against `skills/jim-code-review`. This validator is a development tool and not a runtime dependency of the review skill. Do not invent a validator installation path on another machine; locate its actual bundled skill first.
 
 The initial deliverables are packaged for reuse, with the limitations above. The standalone 0.1.0 release is approved for publication under MIT. Packaging as a public plugin and further automated multi-agent evaluations remain separate decisions. Attribution is recorded in [ATTRIBUTION.md](../ATTRIBUTION.md); no upstream scripts or source fixtures are distributed here.
+
+## 0.1.1
+
+The independent evaluator now checks Python results even when Python runs with optimization enabled. Run `python3 -O evaluations/verify_independent.py evaluations/independent-01/target` from the project root to reproduce the ten synthetic checks. The review instructions are unchanged.
